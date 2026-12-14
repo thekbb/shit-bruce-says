@@ -32,12 +32,12 @@ jobs:
           persist-credentials: false
 
       - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@cbe3b392738ccf3f987d68400dafcf4b0624a56c # v6.2.4
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: arn:aws:iam::${{ vars.AWS_ACCOUNT_ID }}:role/bruce-quotes-github-terraform-plan
           aws-region: ${{ env.AWS_REGION }}
 
       - name: Terraform Plan
-        uses: thekbb/terraform-plan-commenter-action@cf64d3c8071a9d4e3efcd3942b712766d9edfd26 # v2.1.1
+        uses: thekbb/terraform-plan-commenter-action@5bc102bc614030a6bd7506e898cc90b2aeac7f87 # v2.1.2
         with:
           terraform-version: '1.14.3'
